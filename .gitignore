@@ -1,0 +1,17 @@
+# 환자/임상 원본 문서 — 공개 저장소에 절대 push 금지
+*.docx
+*.pdf
+hlt_extracted.txt
+
+# Claude / 에디터 작업 메타
+.claude/
+*.code-workspace
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# OS
+Thumbs.db
+.DS_Store

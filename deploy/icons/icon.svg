@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Full bleed background -->
+  <rect width="512" height="512" fill="#7C3AED"/>
+  <!-- Safe zone: central 80% (offsets 51..461). All content inside. -->
+  <g font-family="-apple-system, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" fill="#FFFFFF">
+    <text x="256" y="200" font-size="86" font-weight="600" opacity="0.85">HLH</text>
+    <text x="256" y="370" font-size="220" font-weight="800" letter-spacing="-8">D3</text>
+  </g>
+</svg>
